@@ -19,5 +19,5 @@ This project solves the "Alert Fatigue" problem by using event-driven architectu
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/bobokhidze/Chaos-App.git](https://github.com/bobokhidze/Chaos-App.git)
-   cd Chaos-App
+   git clone [https://github.com/bobokhidze/Chaos-Application.git](https://github.com/bobokhidze/Chaos-Application.git)
+   cd Chaos-Application
